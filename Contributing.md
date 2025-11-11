@@ -1,5 +1,5 @@
 #🤝 Contributing
-We welcome contributions to the solana-kyc-compliance-sdk from the community! Your efforts help ensure compliance integration remains robust, flexible, and up-to-date with Solana standards.
+## We welcome contributions to the solana-kyc-compliance-sdk from the community! Your efforts help ensure compliance integration remains robust, flexible, and up-to-date with Solana standards.
 Please read this guide to understand how you can contribute, from reporting bugs to submitting code.
 1. 🐛 Reporting Bugs & Filing Issues
 Before submitting a new bug report, please search existing issues to see if your problem has already been addressed.
@@ -45,5 +45,5 @@ yarn run lint   # checks for quality issues
  * A maintainer will review your PR and may request changes before merging.
 ## 4. 🔑 Security Vulnerabilities
 If you discover a security vulnerability, do not open a public GitHub issue.
-Please report it immediately and responsibly to security@[your-project-domain].com. We will acknowledge receipt of your report within 48 hours and provide a timeline for addressing the issue.
+Please report it immediately and responsibly to security@Solana-kyc-compliance-sdk.com. We will acknowledge receipt of your report within 48 hours and provide a timeline for addressing the issue.
 
