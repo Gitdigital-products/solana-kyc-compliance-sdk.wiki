@@ -15,13 +15,13 @@ The solana-kyc-compliance-sdk provides the bridge between traditional KYC/AML sy
 🚀 Quick Start Guide (The 3-Step Integration)
 1. Install the SDK
 Add the library to your client-side or backend application.
-npm install @your-org/solana-kyc-compliance-sdk
+npm install @GitDigital-Products/solana-kyc-compliance-sdk
 # or
-yarn add @your-org/solana-kyc-compliance-sdk
+yarn add @GitDigital-Products/solana-kyc-compliance-sdk
 
 2. Initialize and Verify Status
 Initialize the SDK with your preferred provider configuration.
-import { ComplianceSDK } from '@your-org/solana-kyc-compliance-sdk';
+import { ComplianceSDK } from '@GitDigital-Products/solana-kyc-compliance-sdk';
 import { Connection } from '@solana/web3.js';
 
 const connection = new Connection("..."); 
