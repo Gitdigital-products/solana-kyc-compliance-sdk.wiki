@@ -19,16 +19,19 @@ This account is the definitive on-chain proof of a user's compliance status. It 
 | bump | u8 | The bump seed used to derive this PDA. |
 Canonical Status Codes (KYC_LEVEL)
 The status_code field is critical. Your on-chain programs (like the Transfer Hook) should use these codes for validation.
+
 | Code | Label (SDK/Client) | Description |
 |---|---|---|
 | 0 | Unverified | Default state. User has not completed or failed KYC. |
 | 1 | Verified_Tier1 | Standard verification (KYC/ID). Eligible for basic token operations. |
 | 2 | Verified_Accredited | Enhanced verification (KYC, AML, PEP, Accredited Investor status). |
 | 99 | Flagged_AML | User has failed an AML check and is permanently restricted. |
+
 3. Program Instructions
 The ComplianceSDK is designed to build a single, essential instruction.
 issue_attestation
 The instruction used to create or update a user's ComplianceAttestation account. This instruction must always be signed by the Issuer Wallet.
+
 | Index | Account | Type | Description |
 |---|---|---|---|
 | 0 | [w] Attestation Account | PDA (['attestation', user]) | The account being created or updated. |
@@ -40,6 +43,7 @@ The instruction used to create or update a user's ComplianceAttestation account.
 | 0 | status_code | u8 | The canonical code to write (e.g., 1 for Verified Tier 1). |
 | 1 | jurisdiction | [u8; 2] | The user's country code. |
 | 2 | valid_duration_seconds | u32 | How long, in seconds, the attestation is valid from the time of transaction processing. |
+
 Example Instruction Data (Anchor IDL)
 If using Anchor, the instruction data serialization would follow this format:
 {
